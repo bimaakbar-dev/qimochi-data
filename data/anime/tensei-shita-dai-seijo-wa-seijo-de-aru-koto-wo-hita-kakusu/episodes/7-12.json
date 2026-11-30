@@ -50,7 +50,18 @@
   {
     "number": 10,
     "title": "Episode 10",
-    "duration": 24
+    "duration": 24,
+    "streams": [
+      {
+        "quality": "1080p",
+        "servers": [
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/XaQGkYwS#7WIBP9ZIXAjp4xZF9xFiONbaGxfEbfuCMxTMl8Z4wdE"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 11,
