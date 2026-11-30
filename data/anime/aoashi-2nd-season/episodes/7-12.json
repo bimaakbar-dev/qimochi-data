@@ -82,7 +82,18 @@
   },
   {
     "number": 9,
-    "title": "Episode 9"
+    "title": "Episode 9",
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "animesub",
+            "url": "https://desustream.net/dstream/arcg/?id=NGZLb1JISDFwTGJZOXUwKytGdVJZQzZtSnQxS2lveWZ6eWl1SlhlcmJ0dDdVNktRaDZ4M2VpaFZLR3grbjd6YVRadlZiWUZCaW5td2I1TEVHOXozYmc9PQ=="
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 10,
