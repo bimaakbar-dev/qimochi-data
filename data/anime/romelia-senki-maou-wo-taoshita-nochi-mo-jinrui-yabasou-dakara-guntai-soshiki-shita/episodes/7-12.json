@@ -34,7 +34,18 @@
   {
     "number": 9,
     "title": "Episode 9",
-    "duration": 24
+    "duration": 24,
+    "streams": [
+      {
+        "quality": "1080p",
+        "servers": [
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/KDhwDDjQ#rgtqzAzj_4R8VUUJlJt0M6Oge9oqPbv8r8-3bjBI8d4"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 10,
