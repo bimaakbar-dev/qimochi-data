@@ -67,5 +67,74 @@
         ]
       }
     ]
+  },
+  {
+    "number": 8,
+    "streams": [
+      {
+        "quality": "1080p",
+        "servers": [
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/O3pTkbqS#RML723ol7ZJEljM1EnqanTA_XIfgkEyWnwo4Y8q6Szk"
+          }
+        ]
+      },
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "filedon",
+            "url": "https://filedon.co/embed/v8bA1UvbQb"
+          },
+          {
+            "name": "vidhide",
+            "url": "https://odvidhide.com/embed/hlo9mz7fp97v"
+          },
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/6rRxwBoC#uTDeD4V4YVVNdl0ETa_hi0FUKWpxlVZJHD-AqxZ81BE"
+          }
+        ]
+      },
+      {
+        "quality": "480p",
+        "servers": [
+          {
+            "name": "filedon",
+            "url": "https://filedon.co/embed/caehhfTdmv"
+          },
+          {
+            "name": "vidhide",
+            "url": "https://odvidhide.com/embed/tilfc6o8ikdl"
+          },
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/zz5g2TIA#StnPu4kjAtXJN1bGRuTyETUP7T9bhbdPSSA3kElWdFA"
+          },
+          {
+            "name": "blogs",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dxWFOS4UgCnkMXcWhRmhgcjshcKtf2X04-N3BndM5qnoT35NXCtrSn01GlGBH_N_U6OHr9kJnEl3-Gw4W2bRQpEktWoLfv1Lg1n0MtwyHY0yUa78-eCRxAeWAzFLT1a0wwyQvMw&origin=odongoing2deredesu.blogspot.com"
+          }
+        ]
+      },
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "filedon",
+            "url": "https://filedon.co/embed/R7Asi8tDrH"
+          },
+          {
+            "name": "vidhide",
+            "url": "https://odvidhide.com/embed/qtnvaj9abr60"
+          },
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/q2wWyKoD#A3yqAsDr-tTOddWYHNtAXEye1JgIgxAGpbOCoIevGgk"
+          }
+        ]
+      }
+    ]
   }
 ]
