@@ -18,7 +18,18 @@
   {
     "number": 8,
     "title": "Episode 8",
-    "duration": 23
+    "duration": 23,
+    "streams": [
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dwofImDHQMgB4bk7InWW-tbYShSuOucTXjLgz3oCnbsuiaEJCmJ2Il8IBW1MV4deYcu9kMFT0B8e84vtYW-oDmn6jqCn8EDHAZOrE3yp5ZUPxdi0n7Cff8gCiO9ZxPnchOaxYg"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 9,
