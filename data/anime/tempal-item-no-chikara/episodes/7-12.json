@@ -148,7 +148,18 @@
   },
   {
     "number": 10,
-    "title": "Episode 10"
+    "title": "Episode 10",
+    "streams": [
+      {
+        "quality": "1080p",
+        "servers": [
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/rK4wTAgB#OG9j5JvGwkS337Y3Pp_WAnpZFEGa3BmW1li8cFKgtIU"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 11,
