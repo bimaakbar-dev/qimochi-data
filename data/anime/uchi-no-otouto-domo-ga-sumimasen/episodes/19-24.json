@@ -18,7 +18,18 @@
   {
     "number": 20,
     "title": "Episode 20",
-    "duration": 24
+    "duration": 24,
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "lexanime",
+            "url": "https://desustream.net/dstream/ondesu2/new/hd/index.php?id=alNHMmRXY0hoM2tjNmdNUlJHWk1mQS9uMmpEZ0hCdnFPaDIrbmMrSlFnMD0="
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 21,
