@@ -93,5 +93,19 @@
         ]
       }
     ]
+  },
+  {
+    "number": 6,
+    "streams": [
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyq6SXorTGDxQoC2eRMrAx47jG_JGa18w3pdLWMX3MFYJqJc15_Q6F_yil_zygNFXp5fwXes-pxnly16KjNfuhgs8RbrVz88Oai4p_utlZ3JHYctN6Mdt1NcAUadAKI0LB2yCNn"
+          }
+        ]
+      }
+    ]
   }
 ]
