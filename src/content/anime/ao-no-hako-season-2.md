@@ -38,7 +38,7 @@ trailer: "hJ6Y8PAOUk8"
 
 draft: false
 addedAt: "2026-10-12"
-updatedAt: "2026-11-15"
+updatedAt: "2026-12-02"
 ---
 
 The second season of Ao no Hako.
