@@ -18,7 +18,18 @@
   {
     "number": 8,
     "title": "Episode 8",
-    "duration": 25
+    "duration": 25,
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "animesub",
+            "url": "https://desustream.net/dstream/arcg/?id=RDlUTmZNOFFwS050OEFLWW5LNndXdWt1L1pDbEpQUURtVC9CbmYySVE5SURQdXN5ZDJKUDJFN0wwNWx0cElTMTJUdlA5T2l0YTJvRElrS2EzRGk5eEE9PQ=="
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 9,
