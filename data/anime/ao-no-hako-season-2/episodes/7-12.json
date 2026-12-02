@@ -2,7 +2,18 @@
   {
     "number": 7,
     "title": "Episode 7",
-    "duration": 25
+    "duration": 25,
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "animesub",
+            "url": "https://desustream.net/dstream/arcg/?id=ODFBYXhFdWVTdWEvdjllT0xZWnl3MlhQamczUENFdUZOU1pWQzZkTnh3eGVvaktSRWlRaUo1QVRwTmhBUEtQclFoeEJqRVczSGNIem1sVDR6UUxBTXc9PQ=="
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 8,
