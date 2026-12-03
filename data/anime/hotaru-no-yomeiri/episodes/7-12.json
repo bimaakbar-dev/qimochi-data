@@ -1,7 +1,18 @@
 [
   {
     "number": 7,
-    "title": "Episode 7"
+    "title": "Episode 7",
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "lexanime",
+            "url": "https://desustream.net/dstream/ondesu2/new/hd/index.php?id=WnE5UEdQeElSS1dudGo2aXA3cEt3a01ITFVJRXFNSFNkUkZ4dHlrM01BST0="
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 8,
