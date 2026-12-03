@@ -1,7 +1,18 @@
 [
   {
     "number": 7,
-    "title": "Episode 7"
+    "title": "Episode 7",
+    "streams": [
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dw1EOcuR4doChw0lleHmF8GgqmAF_JM9yrhXwolyiRVfWUg_K7EQ_9cuhg_tqBRLmcExjwDGYsgffTNXLNTjKmv8E718PQqi3cCAmXSuZgjW5awxOB7zAgI1eMt0lPeCLan9S0"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 8,
