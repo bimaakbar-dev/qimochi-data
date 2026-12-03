@@ -87,6 +87,17 @@
   },
   {
     "number": 6,
-    "title": "Episode 6"
+    "title": "Episode 6",
+    "streams": [
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dyiVd_b9pdyYmCseKFdqgGGq5Qz79EdQtumJAnSSwEF4uytFXE2gSzMm4LmxT31cMjb_Dn4OcRLhImVBGGKbKY_3kFHMeJiElrzDCUb_mkQ-MMwHytFo5F7AahRi5zwhR14wCM"
+          }
+        ]
+      }
+    ]
   }
 ]
