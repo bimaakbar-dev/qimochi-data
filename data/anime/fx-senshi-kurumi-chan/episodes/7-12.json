@@ -58,7 +58,18 @@
   {
     "number": 10,
     "title": "Episode 10",
-    "duration": 24
+    "duration": 24,
+    "streams": [
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "HD-1",
+            "url": "https://www.blogger.com/video.g?token=AD6v5dzk1xOzkMeXsfZ33J7R7JYn4Hje-YeNysZf52yZJquTbhbCvG0RcXSEyC4u7x_d2QxQCVlhyYAw3rO8LjjCkjfpc4I1g-hKGxR2Qaxjdepk8WF5U2rLWD6q-mNTFrbgEjhwiW1W"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 11,
