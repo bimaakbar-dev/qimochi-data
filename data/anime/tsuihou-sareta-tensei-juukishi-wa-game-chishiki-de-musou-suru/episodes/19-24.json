@@ -219,7 +219,69 @@
   {
     "number": 23,
     "title": "Episode 23",
-    "duration": 23
+    "duration": 23,
+    "streams": [
+      {
+        "quality": "1080p",
+        "servers": [
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/b8giVRpI#FKY029Zy7fL92EMnSv41hWb34GLxTu9GUVVDn5X2LPg"
+          }
+        ]
+      },
+      {
+        "quality": "720p",
+        "servers": [
+          {
+            "name": "filedon",
+            "url": "https://filedon.co/embed/LZiEQSEdhS"
+          },
+          {
+            "name": "vidhide",
+            "url": "https://odvidhide.com/embed/ohk940x7bt66"
+          },
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/T4JTAQSK#mv2uvsKl3cJQj5iqIZxQoJFKmO96RUvu3biYwzq3b_4"
+          }
+        ]
+      },
+      {
+        "quality": "480p",
+        "servers": [
+          {
+            "name": "filedon",
+            "url": "https://filedon.co/embed/PUcjqz5tJx"
+          },
+          {
+            "name": "vidhide",
+            "url": "https://odvidhide.com/embed/ocycoxrgb80l"
+          },
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/zpQnlQCb#I4BTc32qElsWJ4npx1KHJ9YVUyp4EdZVuPrHlqThkWc"
+          }
+        ]
+      },
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "filedon",
+            "url": "https://filedon.co/embed/eI8jyHtwAH"
+          },
+          {
+            "name": "vidhide",
+            "url": "https://odvidhide.com/embed/ghiewgga39b0"
+          },
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/TtADARgL#HBjw-y-N2wAMOcS16Eu7UmG3hQB_2yMRHyncQHwNvVY"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 24,
