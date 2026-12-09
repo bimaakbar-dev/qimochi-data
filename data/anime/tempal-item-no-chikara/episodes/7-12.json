@@ -163,7 +163,18 @@
   },
   {
     "number": 11,
-    "title": "Episode 11"
+    "title": "Episode 11",
+    "streams": [
+      {
+        "quality": "1080p",
+        "servers": [
+          {
+            "name": "mega",
+            "url": "https://mega.nz/embed/AmQzWSAA#y8a1au7rY3v_VyZgtb7wbu1aGc1RwzosLfaxO5OjqJc"
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 12,
