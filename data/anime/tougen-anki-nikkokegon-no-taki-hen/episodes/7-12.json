@@ -66,7 +66,18 @@
   {
     "number": 11,
     "title": "Episode 11",
-    "duration": 24
+    "duration": 24,
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "lexanime",
+            "url": "https://desustream.net/dstream/ondesu/new/hd/index.php?id=UjJCNTVOQkYxek1ZK00ydHZIdHZKZHp5VlQ5ZFUxQjY3MzFzaHcwY3k0MD0="
+          }
+        ]
+      }
+    ]
   },
   {
     "number": 12,
