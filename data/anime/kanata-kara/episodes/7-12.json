@@ -68,5 +68,19 @@
         ]
       }
     ]
+  },
+  {
+    "number": 12,
+    "streams": [
+      {
+        "quality": "360p",
+        "servers": [
+          {
+            "name": "lexanime",
+            "url": "https://desustream.net/dstream/ondesu/new/hd/index.php?id=ZklyRHRYalNHdWdqM3lZMU1YdFZSQT09"
+          }
+        ]
+      }
+    ]
   }
 ]
